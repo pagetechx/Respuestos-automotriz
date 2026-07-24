@@ -1,0 +1,6 @@
+{
+  "name": "CauqueRepuestos Automotriz",
+  "description": "Venta de repuestos automotrices multimarca en Cauquenes (Antonio Varas). Repuestos de alta calidad para Toyota, Nissan, Chevrolet, Ford, Changan, Hyundai, Kia, Suzuki y más.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
